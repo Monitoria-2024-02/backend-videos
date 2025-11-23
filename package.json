@@ -1,0 +1,31 @@
+{
+  "name": "backend-videos",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Monitoria-2024-02/backend-videos#readme",
+  "bugs": {
+    "url": "https://github.com/Monitoria-2024-02/backend-videos/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monitoria-2024-02/backend-videos.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js",
+    "initDB": "node src/db/initDB.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
